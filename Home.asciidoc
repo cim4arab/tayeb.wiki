@@ -1,0 +1,76 @@
+## دراسات
+
+Tools and Apps
+
+## IDEs
+
+[WebStorm](https://www.jetbrains.com/webstorm/) (JavaScript -including Node.js- & frontend technologies, Go)
+
+IDEA (Java)
+
+WebStorm (JavaScript -including Node.js- & frontend technologies, Go)
+
+[PyCharm](https://www.jetbrains.com/pycharm-edu/) (Python)
+
+[PhpStorm](https://www.jetbrains.com/phpstorm/) (PHP web development)
+
+[Clion](https://www.jetbrains.com/clion/) (C/C++)
+
+Rider (C#/ASP.NET/F#)
+
+RubyMine (Ruby)
+
+DataGrip (Databases)
+
+CodeBlocks
+
+Repl.it
+
+> Visual Studio
+
+## Text editors
+
+[Brackets](http://brackets.io/)
+
+> Sublime Text
+
+[Sublime Text](https://www.sublimetext.com/)
+
+> Visual Studio Code
+
+VSCodium Free/Libre Open Source Software Binaries of VSCode
+
+MonoDevelop
+Notepad++
+Extensions for Text editors
+Visual Studio Code
+REST Client
+
+Jest
+Code Spell Checker
+
+Todo Tree
+
+Design Software
+Krita An end-to-end solution for creating digital art files
+Tilt Brush Tilt Brush lets you paint in 3D space with virtual reality.
+
+Game Development Software
+[Unity] (unity3d.com) Unity is a free, cross-platform, widely used and most popular 3d engine.
+GB Studio GB Studio is a free and easy to use retro adventure game creator for Game Boy available for Mac, Linux and Windows.
+
+Godot Engine Godot is completely free and open-source under the very permissive MIT license.
+BuildBox No-Code mobile game development.
+
+LÖVE LÖVE is a framework you can use to make 2D games in Lua. It's free, open-source, and works on Windows, Mac OS X, Linux, Android and iOS.
+Defold Defold is a free to use, source available, game engine with a developer-friendly license. Defold is owned and developed by the Defold Foundation.
+Cocos2d-x Cocos2d-x is a mature open source cross-platform game development framework that supports 2D and 3D game creation.
+Phaser Phaser is a fun, free and fast 2D game framework for making HTML5 games for desktop and mobile web browsers, supporting Canvas and WebGL 
+
+rendering.
+threejs The aim of the project is to create an easy to use, lightweight, 3D library with a default WebGL renderer.
+
+# The best site for studies and education in Algeria
+image::https://3.bp.blogspot.com/-mk49goy2iqU/YDKu9e_5LMI/AAAAAAAABm0/u5MjnzpESmg4QiL-Xj5wZ7iAMDvSYP3qwCK4BGAYYCw/s1600/%25D8%25A7%25D9%2584%25D8%25B7%25D8%25A7%25D9%2584%25D8%25A8-%25D8%25AF%25D9%258A%25D8%25B2%25D8%25A7%25D8%25AF-Etalib-Dz.webp[الطالب ديزاد]
+
+[الطالب ديزاد](https://etalibdz.blogspot.com)
